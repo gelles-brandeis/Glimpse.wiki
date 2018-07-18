@@ -3,7 +3,7 @@ The Glimpse core is the GUI for viewing and working with video data.  It has no 
 ##### Software requirements
 * Matlab
 * LabView Development System
-* NI Vision
+* National Instruments Vision Development Module
 * `LabView hardware configuration.ini`: The directory that contains the software (`Glimpse.exe` or `Glimpse.llb`) needs this text file, which should point to the default data storage directory by containing: 
 
 ```
