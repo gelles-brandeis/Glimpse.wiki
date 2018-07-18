@@ -7,13 +7,13 @@ Other software (e.g., drivers and the hardware manufacturer's LabView support li
 
 ### Some notes on specific hardware
 
-#### Camera -- Andor iXon (PCI)
+#### Camera -- Andor iXon (PCI) and iXon Ultra (USB 3)
 
 ##### Additional software required 
 Andor SDK Software Development Kit (Must be installed in c:\program files\andor ixon?).  Program must be able to access atm32cd.dll, so this should be placed in the C:\Program Files (x86)\National Instruments\LabVIEW xxxxx directory.
 
 ##### Configuration of software
-Include `ixon camera` and either `ixon512` or `ixon1024` directories in project. There are also some microscope-specific VIs needed.  See `h-nu ixon` directory for examples.
+Include `ixon camera` and either `ixon512`, `ixon1024`, or `ixon ultra1024` directories in project. There are also some microscope-specific VIs needed.  See `h-nu ixon` directory for examples.
 
 ##### Cable
 
