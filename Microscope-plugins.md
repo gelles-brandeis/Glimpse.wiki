@@ -1,7 +1,7 @@
 The microscope plug-ins consist of LabView VIs and controls that are part of the Glimpse software and run alongside the Glimpse core.  The plugins are used in controlling a microscope setup (cameras, shutters, filterwheels,...) and acquiring and saving images.
 
 ### Hardware and supporting software
-The microscope plugin require the commercial software packages listed on the [Glimpse core](https://github.com/gelles-brandeis/Glimpse/wiki/Glimpse-core) page.  We currently run 64-bit Windows7 machines for our microscopes, but use the *32-bit* version of LabView to avoid potential driver problems.  I'm not certain this precaution is necessary.
+The microscope plugins require the commercial software packages listed on the [Glimpse core](https://github.com/gelles-brandeis/Glimpse/wiki/Glimpse-core) page.  We currently run 64-bit Windows7 machines for our microscopes, but use the *32-bit* version of LabView to avoid potential driver problems.  I'm not certain this precaution is necessary.
 
 Other software (e.g., drivers and the hardware manufacturer's LabView support library) may be required to use the plug-in with particular microscope hardware.  Below is information about different hardware setups we have used with microscope plugins and some pointers on getting it working with the software.
 
