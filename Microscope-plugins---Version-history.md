@@ -1,3 +1,6 @@
+### Version 33 -- August 2022
+* Fixed bug to allow all display controller windows to be adjusted
+
 ### Version 32 -- May 2018
 * All current versions in default branch
 * Labview 2015SP1f10
