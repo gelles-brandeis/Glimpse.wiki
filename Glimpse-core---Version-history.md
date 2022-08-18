@@ -1,7 +1,7 @@
 #### Version 55 - August 2022
 * Can now save parts of existing glimpse files as new Glimpse files.
 
-﻿#### Version 54 - Jan 2015
+#### Version 54 - Jan 2015
 * Corrected bug that prevented saving long files (>2Gb) of 16-bit images in `Glimpse core/Seq file v 1/Frames per axquisition file.vi` 
 
 #### Version 53 - June 2014
