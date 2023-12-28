@@ -4,7 +4,7 @@ These are some suggested steps to take to get your microscope setup working with
 
 * Start by installing the [required software](https://github.com/gelles-brandeis/Glimpse/wiki/Glimpse-core#software-requirements) from NI, and Matlab.
 
-* Create an account on Github.  Install Github for Windows.
+* Create an account on Github.  Install [Github Desktop](https://docs.github.com/en/desktop) for Windows. Note that old versions of Windows are not supported by the current version of Github Desktop; for these evironments use [version 3.2.4](https://centralreleases.blob.core.windows.net/github-desktop/releases/3.2.4-603058e2/GitHubDesktopSetup-x64.exe) instead.  See [here](https://stackoverflow.com/questions/76885314/how-to-fix-discardvirtualmemory-could-not-be-located-when-installing-github-de).
 
 * [Clone the Glimpse repository](github-windows://openRepo/https://github.com/gelles-brandeis/Glimpse).  This makes a local copy for you to work with.
 
