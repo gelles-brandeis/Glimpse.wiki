@@ -1,3 +1,6 @@
+### Version 34 -- December 2023
+* Allow occasional acquisition of a particular channel by setting "Acquire only Nth cycle" in Multi-mode acquisition
+
 ### Version 33 -- August 2022
 * Fixed bug to allow all display controller windows to be adjusted
 
