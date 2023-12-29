@@ -59,7 +59,15 @@ This device also has a USB interface, but I wasn’t able to figure out how to g
 
 #### Fluid handling system
 
-We have custom-built fluid-handling systems that each use a Hamilton MVP valve (RS-232) and a Harvard Instruments syringe pump.
+We have custom-built fluid-handling systems that each use a Hamilton MVP valve (RS-232) and a Harvard Apparatus Microliter flow MPC syringe pump.
+
+##### Valve serial port
+
+Named "VALVE" in NI-MAX.  RS232 settings 9600, 7, Odd, 1, no flow control.
+
+##### Pump serial port
+
+Named "PUMP" in NI-MAX. RS232 settings 9600, 8, None, 1, no flow control
 
 #### Knobs -- Griffin Powermate knobs (USB) DEFUNCT
 
