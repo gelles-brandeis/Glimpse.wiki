@@ -1,2 +1,3 @@
 These step-by-step instructions are intended specifically for the Gelles lab microscopes, but others may find them useful as general guidance
-1. The 
+1. Code and debug software working in the environment of the project file for the particular microscope.  Make sure hardware-specific VIs are saved in the subdirectory specific for the particular hardware/microscope. 
+1. Some DLLs are referenced in multiple VIs; make sure they all reference the same copy of the DLL (e.g., by convention I have 
