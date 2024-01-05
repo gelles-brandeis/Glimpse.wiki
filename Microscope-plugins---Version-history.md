@@ -1,5 +1,7 @@
 ### Version 34 -- December 2023
-* Allow occasional acquisition of a particular channel by setting "Acquire only Nth cycle" in Multi-mode acquisition
+* Allow occasional acquisition of a particular channel by setting 
+"Acquire only Nth cycle" in Multi-mode acquisition menu.
+* Fixed fluid handling so that it works on both microscopes.
 
 ### Version 33 -- August 2022
 * Fixed bug to allow all display controller windows to be adjusted

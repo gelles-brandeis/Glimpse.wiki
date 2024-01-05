@@ -5,16 +5,16 @@ These step-by-step instructions are intended specifically for the Gelles lab mic
 > * Confirming that typedef substitutions are correct
 > * Re-linking to typedefs (using that right-click menu option)
 > * Re-linking DLL calls (use the "configure" right-click menu option and just say "OK").
-1. Make any needed modifications to the code.  If new hardware-specific VIs are created, make sure they are saved in the subdirectory specific for the particular hardware/microscope. 
-1. Some DLLs are referenced in multiple VIs; make sure they all reference the same copy of the DLL (e.g., by convention I have ATMCD32D.DLL, which runs the Andor cameras, always stored in C:\Program Files (x86)\BDS2006).
+1. Make any needed modifications to the code.  
+If new hardware-specific VIs are created, make sure they are 
+saved in the subdirectory specific for the particular hardware/microscope. 
+1. Test run again and fix as needed.
+1. Update the version number VI.  Open the build configuration and 
+give the destination file a version-specific name.
+1. Some DLLs are referenced in multiple VIs; make sure they 
+all reference the same copy of the DLL (e.g., by convention I have ATMCD32D.DLL, which runs the Andor cameras, always stored in C:\Program Files (x86)\BDS2006).
 look for conflicts, resolve only if necessary
-1. Test run again from project.
-
-
-build spec destination path give version suffix
-
-build
-
-copy output file from C:\Users\gelles\Documents\Builds\Glimpse to C:\Program Files (x86)\Gelles Lab Software
-
-run as administrator
+1. Build
+1. Copy output .LLB from C:\Users\gelles\Documents\Builds\Glimpse to C:\Program Files (x86)\Gelles Lab Software
+1. Run LLB as administrator, fix any things that need fixing 
+(look for broken arrows again) and save.
